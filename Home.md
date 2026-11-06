@@ -6,7 +6,7 @@ For now, while we don't have that much to write about, the GUI shall be in the H
 Each schematic represents a view of which user role will have, based on user stories.
 
 Users:
-![UserGui](https://github.com/Olives-Organization-301/CMPUT301F26olivesProject/blob/main/doc/Entrants-Gui.png)
+![UserGui](https://github.com/Olives-Organization-301/CMPUT301F26olivesProject/blob/main/doc/EntrantsGUIupdated.png)
 
 Campsite Owners:
 ![CampsiteOwnersGui](https://github.com/Olives-Organization-301/CMPUT301F26olivesProject/blob/main/doc/Campsite_Owners-Gui.png)
