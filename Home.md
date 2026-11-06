@@ -12,4 +12,4 @@ Campsite Owners:
 ![CampsiteOwnersGui](https://github.com/Olives-Organization-301/CMPUT301F26olivesProject/blob/main/doc/CampsiteOwnerGUIUpdated.png)
 
 Admins:
-![AdminGui](https://github.com/Olives-Organization-301/CMPUT301F26olivesProject/blob/main/doc/Admin-Gui.png)
+![AdminGui](https://github.com/Olives-Organization-301/CMPUT301F26olivesProject/blob/main/doc/AdminUIUpdated.png)
