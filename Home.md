@@ -21,4 +21,5 @@ This UML diagram provides a more streamlined and appealing visualization of how 
 ![UML](https://raw.githubusercontent.com/Olives-Organization-301/CMPUT301F26olivesProject/refs/heads/main/doc/CMPUT301-Olives-Project-UML.drawio.png)
 
 # CRC Cards:
-[CRC](https://github.com/Olives-Organization-301/CMPUT301F26olivesProject/blob/main/doc/301ProjectTeamOlivesCRCCards.pdf)
+These are the CRC cards for all of our classes made during this project.
+[CRC](https://github.com/Olives-Organization-301/CMPUT301F26olivesProject/blob/main/doc/301ProjectTeamOlivesCRCCardsFINAL.pdf)
