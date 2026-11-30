@@ -18,7 +18,7 @@ Admins:
 # UML Diagram
 This UML diagram provides a more streamlined and appealing visualization of how the classes in our code connect with each other. This also includes the databases we've used, which also have their fair sort of functions and variables used throughout.
 
-
+![UML](https://github.com/Olives-Organization-301/CMPUT301F26olivesProject/blob/main/doc/CMPUT301-Olives-Project-UML.drawio.png)
 
 # CRC Cards:
 [CRC](https://github.com/Olives-Organization-301/CMPUT301F26olivesProject/blob/main/doc/301ProjectTeamOlivesCRCCards.pdf)
