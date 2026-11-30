@@ -1,4 +1,4 @@
-Welcome to the CMPUT301F26olivesProject wiki!
+Welcome to **Fyreserve**, our 301 project! This app allows prospective campers to book reservations for campsites across Alberta (using a randomized lottery system), and allows campsite owners to put their campsites up for reservation.
 
 # GUI
 We apologize for the messiness; Nobody in this group has ever used Figma before, and we couldn't learn it on time.
